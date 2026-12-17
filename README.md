@@ -1,0 +1,1 @@
+# simulator-statii-versiuni
